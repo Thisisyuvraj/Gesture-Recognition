@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gesture Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Gesture Recognition Control Panel</h1>
+
+    <div class="button-container">
+        <button onclick="setMode('scroll')">Scroll Control</button>
+        <button onclick="setMode('volume')">Volume Control</button>
+        <button onclick="setMode('mouse')">Mouse Control</button>
+        <button onclick="setMode('none')">Default Mode</button>
+    </div>
+
+    <div class="video-container">
+        <img id="video" src="{{ url_for('video_feed') }}">
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
