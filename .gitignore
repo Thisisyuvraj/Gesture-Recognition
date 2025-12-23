@@ -1,0 +1,15 @@
+# Virtual Environments
+venv/
+venv310/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
