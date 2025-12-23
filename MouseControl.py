@@ -35,10 +35,10 @@ while True:
             if(distance<30):
                 py.click()
 
-    #cv2.imshow("Video Feed", img)
-    #key = cv2.waitKey(1)
-    #if(key == 27): 
-    #    break
+    cv2.imshow("Video Feed", img)
+    key = cv2.waitKey(1)
+    if(key == 27): 
+        break
 
 capture.release()
 cv2.destroyAllWindows()

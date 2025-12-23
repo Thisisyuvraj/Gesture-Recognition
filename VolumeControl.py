@@ -34,10 +34,10 @@ while True:
             cv2.rectangle(img, (50, int(volBar)), (80, 270), (255, 0, 0), cv2.FILLED)
             volume.SetMasterVolumeLevel(vol, None)
 
-    #cv2.imshow("Video Feed", img)
-    #key = cv2.waitKey(1)
-    #if(key == 27): 
-    #    break
+    cv2.imshow("Video Feed", img)
+    key = cv2.waitKey(1)
+    if(key == 27): 
+        break
 
 capture.release()
 cv2.destroyAllWindows()
